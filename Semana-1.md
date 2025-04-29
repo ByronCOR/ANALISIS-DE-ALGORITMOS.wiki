@@ -15,7 +15,7 @@ los métodos que aprendimos  en la escuela para sumar , multiplicar y dividir nu
 - Estudio y análisis sistemático de algoritmos.
 - Permite comparar y elegir algoritmos según el contexto.
 - Incluso con computadores rápidos, algunos problemas requieren algoritmos eficientes.
-- 👉 *Una buena elección puede marcar la diferencia entre resolver o no un problema.*
+- *Una buena elección puede marcar la diferencia entre resolver o no un problema.*
 
 ---
 
@@ -36,7 +36,7 @@ los métodos que aprendimos  en la escuela para sumar , multiplicar y dividir nu
 
 ## 5. Análisis de Algoritmos
 
-### 📌 Análisis Empírico
+### Análisis Empírico
 1. Implementar el algoritmo.
 2. Medir el tiempo de ejecución.
 3. Probar con diferentes tamaños de entrada.
@@ -47,7 +47,7 @@ los métodos que aprendimos  en la escuela para sumar , multiplicar y dividir nu
 - Los resultados dependen del entorno.
 - No garantiza generalización.
 
-### 📌 Análisis Teórico
+###  Análisis Teórico
 - Se usa pseudocódigo y funciones de tiempo `T(n)`.
 - Independiente del hardware o lenguaje.
 - Ejemplo: 
@@ -77,7 +77,7 @@ los métodos que aprendimos  en la escuela para sumar , multiplicar y dividir nu
 - Prueba indirecta: negar lo que se quiere probar y mostrar contradicción.
 - Ejemplo: Euclides prueba que hay infinitos números primos.
 
-### 🔹 Inducción Matemática
+###  Inducción Matemática
 1. **Caso base**
 2. **Hipótesis de inducción**
 3. **Paso inductivo**
