@@ -1,10 +1,9 @@
 ```java
 public class MergeSort {
 
-    // Método para hacer la fusión de dos subarreglos ordenados
     public static void merge(int[] A, int p, int q, int r) {
-        int nL = q - p + 1; // longitud del subarreglo izquierdo
-        int nR = r - q;     // longitud del subarreglo derecho
+        int nL = q - p + 1;
+        int nR = r - q;     
 
         int[] L = new int[nL];
         int[] R = new int[nR];
@@ -23,7 +22,7 @@ public class MergeSort {
         int j = 0; // índice para R
         int k = p; // índice para A
 
-        // Fusionar los arreglos temporales en A[p..r]
+       
         while (i < nL && j < nR) {
             if (L[i] <= R[j]) {
                 A[k] = L[i];
@@ -35,14 +34,14 @@ public class MergeSort {
             k++;
         }
 
-        // Copiar los elementos restantes de L (si hay)
+       
         while (i < nL) {
             A[k] = L[i];
             i++;
             k++;
         }
 
-        // Copiar los elementos restantes de R (si hay)
+     
         while (j < nR) {
             A[k] = R[j];
             j++;
@@ -50,7 +49,7 @@ public class MergeSort {
         }
     }
 
-    // Método auxiliar para mostrar el arreglo
+  
     public static void printArray(int[] A) {
         for (int value : A) {
             System.out.print(value + " ");
@@ -58,7 +57,6 @@ public class MergeSort {
         System.out.println();
     }
 
-    // Ejemplo para probar el método merge
     public static void main(String[] args) {
         int[] A = {1, 3, 5, 2, 4, 6};
         int p = 0;
