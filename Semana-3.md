@@ -8,19 +8,19 @@ public class MergeSort {
         int[] L = new int[nL];
         int[] R = new int[nR];
 
-        // Copiar A[p..q] en L[0..nL-1]
+        
         for (int i = 0; i < nL; i++) {
             L[i] = A[p + i];
         }
 
-        // Copiar A[q+1..r] en R[0..nR-1]
+        
         for (int j = 0; j < nR; j++) {
             R[j] = A[q + 1 + j];
         }
 
-        int i = 0; // índice para L
-        int j = 0; // índice para R
-        int k = p; // índice para A
+        int i = 0; 
+        int j = 0; 
+        int k = p; 
 
        
         while (i < nL && j < nR) {
@@ -60,7 +60,7 @@ public class MergeSort {
     public static void main(String[] args) {
         int[] A = {1, 3, 5, 2, 4, 6};
         int p = 0;
-        int q = 2; // divide en [1,3,5] y [2,4,6]
+        int q = 2;
         int r = 5;
 
         System.out.println("Antes de merge:");
