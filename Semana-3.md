@@ -74,4 +74,3 @@ public class MergeSort {
         printArray(A);
     }
 }
-java```
