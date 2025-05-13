@@ -3,4 +3,4 @@
 
 PRUEBA DE ESCRITORIO
 
-blob:https://web.whatsapp.com/d65bcd91-1021-4bd4-88e4-b5c32b7e265a
+![WhatsApp Image 2025-05-13 at 5 34 24 PM](https://github.com/user-attachments/assets/42211613-7c43-4942-9ece-fcc0bbe5f283)
