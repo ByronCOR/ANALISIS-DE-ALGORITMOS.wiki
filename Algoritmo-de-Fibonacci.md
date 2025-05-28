@@ -1,5 +1,7 @@
-public class FibonacciRecursivo {
+public class FibonacciRecursivo 
 
+
+{
     public static int fibonacci(int n) {
         if (n == 0) return 0;
         if (n == 1) return 1;
@@ -13,6 +15,7 @@ public class FibonacciRecursivo {
         }
     }
 }
+
 # Identificación de la Recurrencia
 
 La función fibonacci(n) se llama a sí misma dos veces por cada llamada cuando n > 1, generando un árbol binario de llamadas. Por cada nivel de profundidad, el número de llamadas se multiplica.
@@ -62,8 +65,10 @@ T(n) = T(n - 1) + T(n - 2) + d
 T(n) ≤ c * 2^(n - 1) + c * 2^(n - 2) + d
 T(n) ≤ c * 2^(n - 2) * (2 + 1) + d
 T(n) ≤ 3c * 2^(n - 2) + d
+
 Esto sigue siendo O(2^n), ya que:
 
 
 3c * 2^(n - 2) = (3/4)c * 2^n
+
 Lo que prueba que la complejidad crece como máximo exponencialmente.
