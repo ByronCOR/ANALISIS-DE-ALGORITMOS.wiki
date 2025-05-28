@@ -16,6 +16,8 @@ public class FibonacciRecursivo
     }
 }
 ```java
+
+
 # Identificación de la Recurrencia
 
 La función fibonacci(n) se llama a sí misma dos veces por cada llamada cuando n > 1, generando un árbol binario de llamadas. Por cada nivel de profundidad, el número de llamadas se multiplica.
