@@ -1,1 +1,1 @@
-![]("C:\Users\PC\Downloads\WhatsApp Image 2025-05-30 at 10.24.55 PM.jpeg")
+https://github.com/ByronCOR/ANALISIS-DE-ALGORITMOS/blob/main/WhatsApp%20Image%202025-05-30%20at%2010.24.55%20PM.jpeg?raw=true
