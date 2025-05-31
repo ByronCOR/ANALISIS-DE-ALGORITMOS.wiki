@@ -1,1 +1,1 @@
-https://github.com/ByronCOR/ANALISIS-DE-ALGORITMOS/blob/main/WhatsApp%20Image%202025-05-30%20at%2010.24.55%20PM.jpeg?raw=true
+![](https://github.com/ByronCOR/ANALISIS-DE-ALGORITMOS/blob/main/WhatsApp%20Image%202025-05-30%20at%2010.24.55%20PM.jpeg?raw=true)
