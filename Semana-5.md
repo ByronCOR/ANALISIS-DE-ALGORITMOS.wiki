@@ -1,10 +1,6 @@
-# Resumen de Notación Asintótica
 
-Este documento resume los conceptos fundamentales de las notaciones asintóticas O, Ω y Θ, usadas en el análisis de algoritmos.
 
----
-
-## 2.2 Notación Omega (Ω) – Cota inferior
+##  Notación Omega (Ω) – Cota inferior
 
 - La notación Ω(g(n)) nos da una cota inferior del crecimiento de una función.
 - Si decimos que f(n) ∈ Ω(g(n)), significa que para valores suficientemente grandes de n, la función f(n) crece al menos tan rápido como g(n), ignorando constantes.
@@ -13,7 +9,7 @@ Este documento resume los conceptos fundamentales de las notaciones asintóticas
 
 ---
 
-## 2.3 Notación Theta (Θ) – Cota ajustada (exacta)
+## Notación Theta (Θ) – Cota ajustada (exacta)
 
 - La notación Θ(g(n)) representa una cota superior e inferior al mismo tiempo.
 - Si f(n) ∈ Θ(g(n)), entonces existen constantes positivas c₁, c₂ y n₀ tal que:
@@ -26,7 +22,7 @@ Este documento resume los conceptos fundamentales de las notaciones asintóticas
 
 ---
 
-## 2.4 Notación Asintótica Condicional
+## Notación Asintótica Condicional
 
 - Las notaciones O, Ω y Θ se pueden aplicar en contextos específicos como el mejor caso, peor caso y caso promedio de un algoritmo.
 - Por ejemplo, en el algoritmo de ordenamiento por inserción (insertion sort):
